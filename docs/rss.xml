@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:01:38 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 30 novembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3599</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3599</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Michele Tonnini
+
+La rimonta dell’alta pressione azzorriana darà luogo a tempo in prevalenza stabile e assenza di convezione significativa. Da segnalare solo la presenza di nuvolosità bassa…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3599"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMiwicHVyIjoiYmxvYl9pZCJ9fQ==--30aadef7b3817492603493666f524c7d9fc3bfa0/mappa_30-11-2026.png" type="image/png" length="0"/>
+      <pubDate>Sun, 29 Nov 2026 10:50:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 29 novembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3598</link>
@@ -234,18 +246,6 @@ Previsore/i: Gabriele Bentivoglio
 L'indebolimento dell'alta pressione apre la strada a temporali e precipitazioni intense sul Centro-Nord specialmente sul versante tirrenico e sui rilievi costieri fra Croazia e Venezia…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3580"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4OCwicHVyIjoiYmxvYl9pZCJ9fQ==--d0e740cebadb6a25912df9ad2acc3c728196f0f3/09_11_2026.png" type="image/png" length="0"/>
       <pubDate>Mon, 09 Nov 2026 11:52:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 9 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3579</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3579</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Michele Tonnini
-
-La parziale rimonta di un campo di alta pressione di matrice subtropicale darà luogo ad una giornata in prevalenza stabile con precipitazioni assenti su gran…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3579"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--e103190936aac6d62d0076e2f0e1fa849975d906/mappa_09-11-2026.png" type="image/png" length="0"/>
-      <pubDate>Sun, 08 Nov 2026 15:25:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
