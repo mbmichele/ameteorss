@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 29 novembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3598</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3598</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Giorgio Rotunno
+
+Su buona parte del dominio previsionale proseguirà l'avvezione di aria fredda continentale dai quadranti nord-orientali. Il profilo atmosferico, dalle regioni settentrionali a quelle centrali, risulterà…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3598"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMSwicHVyIjoiYmxvYl9pZCJ9fQ==--f7f5b31b962b7b120b678589c811ce9d41fe5edb/29_11_2026.png" type="image/png" length="0"/>
+      <pubDate>Sun, 29 Nov 2026 08:50:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 28 novembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3597</link>
@@ -234,18 +246,6 @@ Previsore/i: Michele Tonnini
 La parziale rimonta di un campo di alta pressione di matrice subtropicale darà luogo ad una giornata in prevalenza stabile con precipitazioni assenti su gran…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3579"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--e103190936aac6d62d0076e2f0e1fa849975d906/mappa_09-11-2026.png" type="image/png" length="0"/>
       <pubDate>Sun, 08 Nov 2026 15:25:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 8 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3578</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3578</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Giorgio Rotunno
-
-Gli ultimi segmenti di aria fredda nella medio-alta troposfera legate al passaggio di un'onda depressionaria continueranno a scorrere a ridosso del Mar Adriatico e nei…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3578"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4NCwicHVyIjoiYmxvYl9pZCJ9fQ==--21bbbf4db5138a12cd17b642b67521d262daa0ec/08_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Sat, 07 Nov 2026 17:15:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
