@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:01:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:01:57 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 2 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3601</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3601</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Diego Bellotti
+
+Sul dominio di previsione le condizioni meteorologiche saranno caratterizzate da un anticiclone a Nord e lo scorrimento di un cut-off in quota al Sud associato…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3601"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--222568725e4a318268954b92aeb2868eb059a391/02-12-2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Tue, 01 Dec 2026 16:52:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 1 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3600</link>
@@ -234,18 +246,6 @@ Previsore/i: Francesco De Martin
 Un sistema depressionario associato ad un atmospheric river attraversera' l'Italia apportando condizioni di maltempo. Sono probabili dei temporali tra Mar Ligure, Corsica, Lazio, Toscana, Liguria,…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3582"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5MSwicHVyIjoiYmxvYl9pZCJ9fQ==--29ea07ee188c439221da90d5c63c1549fb110ee3/12_11_2026.svg" type="image/*" length="0"/>
       <pubDate>Wed, 11 Nov 2026 20:45:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 11 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3581</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3581</guid>
-      <description>Pericolosità: Pericolosità 1
-
-Previsore/i: Diego Bellotti
-
-Un'onda lunga depressionaria con tesi flussi da WSW comportano il trasporto di masse d'aria relativamente miti e ricche di vapore acqueo in direzione del Mar…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3581"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5MCwicHVyIjoiYmxvYl9pZCJ9fQ==--92bfa09195ee6ce1a4bd7778fd5fd326691fa1e9/11-11-2026.jpg" type="image/jpeg" length="0"/>
-      <pubDate>Tue, 10 Nov 2026 16:43:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
