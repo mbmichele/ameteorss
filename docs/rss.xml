@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:01:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:01:48 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 3 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3602</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3602</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Pierluigi Randi
+
+Un vasto promontorio anticiclonico di origine sub-tropicale in quota corrisponde alla chiusura di un massimo tra Mare del Nord ed Europa centro-orientale, garantendo generale stabilità…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3602"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNSwicHVyIjoiYmxvYl9pZCJ9fQ==--e352aa1b280c1a51606c0519c2d9e32327c4927d/03_12_2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Wed, 02 Dec 2026 17:36:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 2 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3601</link>
@@ -234,18 +246,6 @@ Previsore/i: Federico Negro
 Una perturbazione organizzata con un minimo pressorio profondo in rapido moto a oriente insisterà ancora sull'Italia. Un livello 1 è stato emesso per grandinate isolate,…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3583"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5MiwicHVyIjoiYmxvYl9pZCJ9fQ==--38c422fb5e42d19982019745c4c48862245df211/13_11_2026.png" type="image/png" length="0"/>
       <pubDate>Thu, 12 Nov 2026 23:23:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 12 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3582</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3582</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Francesco De Martin
-
-Un sistema depressionario associato ad un atmospheric river attraversera' l'Italia apportando condizioni di maltempo. Sono probabili dei temporali tra Mar Ligure, Corsica, Lazio, Toscana, Liguria,…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3582"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5MSwicHVyIjoiYmxvYl9pZCJ9fQ==--29ea07ee188c439221da90d5c63c1549fb110ee3/12_11_2026.svg" type="image/*" length="0"/>
-      <pubDate>Wed, 11 Nov 2026 20:45:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
