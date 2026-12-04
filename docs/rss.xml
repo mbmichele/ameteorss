@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:01:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 5 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3604</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3604</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Pier Luigi Trudu
+
+Nella giornata di sabato il dominio previsionale sarà ancora caratterizzato da prevalenti condizioni anticicloniche. Non sono pertanto previsti temporali.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3604"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNywicHVyIjoiYmxvYl9pZCJ9fQ==--62055118dbcbbda8f0780fbe483c483bc00d12b2/05_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Fri, 04 Dec 2026 22:10:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 4 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3603</link>
@@ -234,18 +246,6 @@ Previsore/i: Diego Bellotti
 La situazione a scala sinottica vedrà il transito di un'onda corta da W verso ESE che andrà a sollecitare la formazione dei temporali espressamente al…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3585"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5NSwicHVyIjoiYmxvYl9pZCJ9fQ==--471c0bd78152625b84b57d5b0f81a13717848579/15-11-2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Sat, 14 Nov 2026 19:40:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 14 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3584</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3584</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Pier Luigi Trudu
-
-Nella seconda parte della giornata di sabato l'ingresso di una blanda saccatura sul Mediterraneo Occidentale determinerà un aumento dell'instabilità sui settori occidentali del dominio di…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3584"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5MywicHVyIjoiYmxvYl9pZCJ9fQ==--68d334339322c7dae5d8adf4e923bbb0c20c128a/14_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Fri, 13 Nov 2026 13:29:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
