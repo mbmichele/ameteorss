@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:01:49 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 9 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3606</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3606</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Diego Bellotti
+
+Il quadro sinottico sul dominio di previsione vedrà la persistenza di flussi da NNW in media-alta troposfera; nel corso della giornata transiterà un onda corta…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3606"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxOSwicHVyIjoiYmxvYl9pZCJ9fQ==--495680ad1869f934319367721d4454aca99f18d4/09-12-2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Tue, 08 Dec 2026 16:16:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 7 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3605</link>
@@ -234,18 +246,6 @@ Previsore/i: Gabriele Bentivoglio
 L'avvicinamento di un minimo di pressione dall'Atlantico verso l'Europa centrale favorisce la risalita di un flusso umido da sud-ovest diretto inizialmente verso l'Appennino Settentrionale, in…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3587"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5OSwicHVyIjoiYmxvYl9pZCJ9fQ==--0c60c7913826e6bd293963af7d48523e9ff2774a/17_09_11_2026.png" type="image/png" length="0"/>
       <pubDate>Mon, 16 Nov 2026 10:18:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 16 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3586</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3586</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Michele Tonnini
-
-Flussi tesi occidentali piloteranno nella giornata di lunedì un nuovo sistema perturbato, proveniente dall’Europa occidentale. Tra la notte e la mattinata di lunedì è atteso…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3586"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzc5OCwicHVyIjoiYmxvYl9pZCJ9fQ==--8552a1f1d001fb8a781261a103149420f1310e9e/mappa_16-11-2026.png" type="image/png" length="0"/>
-      <pubDate>Sun, 15 Nov 2026 16:27:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
