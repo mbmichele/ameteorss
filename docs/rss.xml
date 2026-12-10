@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:01:46 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 11 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3609</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3609</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Federico Negro
+
+L'Italia si trova sul bordo orientale di un vasto anticiclone subtropicale. Un fronte perturbato si approssimerà domani alla catena alpina, mentre alcune precipitazioni interesseranno il…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3609"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgyMiwicHVyIjoiYmxvYl9pZCJ9fQ==--b90c229e8cd29e3c4da7fd5ea04ccce7beec518b/11_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Thu, 10 Dec 2026 21:15:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 10 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3608</link>
@@ -234,18 +246,6 @@ Previsore/i: Pierluigi Randi
 La situazione a scala sinottica vedrà il transito di una veloce ma profonda onda depressionaria da W di origine atlantica inserita in un intenso flusso…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3589"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwMSwicHVyIjoiYmxvYl9pZCJ9fQ==--ef2dc78d4d24ac31560804071bff4071488b9246/19_11_2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Wed, 18 Nov 2026 17:56:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 18 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3588</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3588</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Diego Bellotti
-
-Intensi e tesi flussi da WNW permarranno sull'Europa centro-occidentale associate al transito di una forte corrente getto in alta troposfera. Nel corso del pomeriggio-sera sono…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3588"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwMCwicHVyIjoiYmxvYl9pZCJ9fQ==--0bda0af9cb38b377a5ad90d85de1dbdeae1f0390/18-11-2026.jpg" type="image/jpeg" length="0"/>
-      <pubDate>Tue, 17 Nov 2026 14:54:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
