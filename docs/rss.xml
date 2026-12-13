@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 14 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3611</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3611</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Michele Tonnini
+
+La graduale rimonta da ovest dell’alta pressione di matrice subtropicale darà luogo a tempo stabile ed in prevalenza soleggiato su gran parte del dominio previsionale,…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3611"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgyNCwicHVyIjoiYmxvYl9pZCJ9fQ==--37bf8f1169259b11d16d35ae9769002fbc214bff/mappa_14-12-2026.png" type="image/png" length="0"/>
+      <pubDate>Sun, 13 Dec 2026 16:08:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 12 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3610</link>
@@ -234,18 +246,6 @@ Previsore/i: Daniele Nigro
 Nella giornata di sabato, la rimonta di un campo di alta pressione garantirà condizioni di tempo stabile su tutta la penisola. Non sono previsti temporali…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3591"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwMywicHVyIjoiYmxvYl9pZCJ9fQ==--193bc7a238a0f78d445315f72ca872f484ffedb4/21_11_2026.png" type="image/png" length="0"/>
       <pubDate>Fri, 20 Nov 2026 15:51:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 20 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3590</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3590</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Federico Negro
-
-Dopo il passaggio del ramo frontale, correnti occidentali alquanto intense scorreranno in alta quota sul centro-nord Italia, mentre al sud Italia rimonterà un'alta pressione. In…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3590"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwMiwicHVyIjoiYmxvYl9pZCJ9fQ==--8a65ff00e3646c6fa6af84f7589873f699f0f515/20_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Thu, 19 Nov 2026 21:47:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
