@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 15 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3612</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3612</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Gabriele Bentivoglio
+
+Avanza da ovest un promontorio anticiclonico che garantirà condizioni di generalizzata stabilità su tutto il dominio previsionale. Non vengono emessi livelli di pericolosità. Non si…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3612"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgyNSwicHVyIjoiYmxvYl9pZCJ9fQ==--f9a6657ff3c17329e547f6b5143f6d2b5699f9da/15_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Mon, 14 Dec 2026 10:57:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 14 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3611</link>
@@ -234,18 +246,6 @@ Previsore/i: Giorgio Rotunno
 Il rapido avvio di una circolazione ciclone sul Mar Ligure favorirà la formazione di temporali frontali in estensione dalla Liguria di Levante verso i settori…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3592"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwNCwicHVyIjoiYmxvYl9pZCJ9fQ==--a8d9db6f8767e2bd969915678c339bf79e8343e0/22_11_2026.png" type="image/png" length="0"/>
       <pubDate>Sat, 21 Nov 2026 22:10:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 21 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3591</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3591</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Daniele Nigro
-
-Nella giornata di sabato, la rimonta di un campo di alta pressione garantirà condizioni di tempo stabile su tutta la penisola. Non sono previsti temporali…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3591"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwMywicHVyIjoiYmxvYl9pZCJ9fQ==--193bc7a238a0f78d445315f72ca872f484ffedb4/21_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Fri, 20 Nov 2026 15:51:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
