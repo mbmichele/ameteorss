@@ -5,7 +5,7 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:01:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:01:58 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
     <item>
       <title>Previsione per il 16 dicembre 2026</title>
@@ -234,18 +234,6 @@ Previsore/i: Diego Bellotti
 Una nuova onda depressionaria di matrice atlantica approccerà soprattutto i versanti tirrenici del territorio nazionale e sarà associata alla formazione di un minimo di bassa…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3594"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwNywicHVyIjoiYmxvYl9pZCJ9fQ==--5149f227d3d385589c2f4d800d4441b868b45f61/25-11-2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Tue, 24 Nov 2026 19:50:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 24 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3593</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3593</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Gabriele Bentivoglio
-
-L'arrivo di un promontorio anticiclonico rende più stabili le condizioni sul dominio previsionale, per cui non sono attesi temporali significativi e non vengono emessi livelli…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3593"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwNSwicHVyIjoiYmxvYl9pZCJ9fQ==--ae5ea2176e3761aa8c7566e030b9f6bd1161e540/24_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Mon, 23 Nov 2026 15:03:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
