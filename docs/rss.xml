@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:01:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:01:59 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 19 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3616</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3616</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Pier Luigi Trudu
+
+Una saccatura atlantica transita sul dominio previsionale e determina a più riprese avvezione di aria relativamente fredda in quota sospinta da flussi tesi occidentali alla…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3616"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgyOSwicHVyIjoiYmxvYl9pZCJ9fQ==--dbe3205e1b6e98b8dd7fa0ec44b55159153a0f54/19_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Fri, 18 Dec 2026 12:02:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 18 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3615</link>
@@ -234,18 +246,6 @@ Previsore/i: Federico Negro
 Sebbene sul territorio nazionale non siano previsti temporali, ma possibili rovesci convettivi nel pomeriggio-sera all'entrata della bora in Puglia e in alto Adriatico, a seguito…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3596"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwOSwicHVyIjoiYmxvYl9pZCJ9fQ==--5973f0f0e22c7f6a7fbd2b62fd6aa8e0b7768080/27_11_2026.png" type="image/png" length="0"/>
       <pubDate>Thu, 26 Nov 2026 22:48:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 26 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3595</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3595</guid>
-      <description>Pericolosità: Pericolosità 1
-
-Previsore/i: Pierluigi Randi
-
-Un cut-off in quota, inserito in una vasta saccatura di origine atlantica, tenderà a portarsi dal Golfo di Genova ai paesi danubiani, mantenendo su buona…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3595"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwOCwicHVyIjoiYmxvYl9pZCJ9fQ==--c4f33a5dac7fd13be502577273d3ceda3942807f/26_11_2026.jpg" type="image/jpeg" length="0"/>
-      <pubDate>Wed, 25 Nov 2026 19:56:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
