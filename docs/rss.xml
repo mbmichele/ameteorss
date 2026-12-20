@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 21 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3617</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3617</guid>
+      <description>Pericolosità: Pericolosità 1
+
+Previsore/i: Michele Tonnini
+
+Un canale depressionario nord atlantico condiziona il tempo sul bacino del Mediterraneo, con l’ingresso in sequenza di numerosi fronti instabili. Ne scaturiscono condizioni di spiccata…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3617"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzMCwicHVyIjoiYmxvYl9pZCJ9fQ==--7f404c98e6b55718cadb4c91d4827fd822303174/mappa_21-12-2026.png" type="image/png" length="0"/>
+      <pubDate>Sun, 20 Dec 2026 18:52:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 19 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3616</link>
@@ -234,18 +246,6 @@ Previsore/i: Daniele Nigro
 Nella giornata di sabato, la discesa di una saccatura da nord determinerà condizioni di debole instabilità sulle regioni centro-meridionali. Tale saccatura sarà accompagnata da un’avvezione…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3597"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMCwicHVyIjoiYmxvYl9pZCJ9fQ==--d5c6a1e51145de52c998a0d6cbf0d6ae4e76e921/28_11_2026.png" type="image/png" length="0"/>
       <pubDate>Fri, 27 Nov 2026 13:03:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 27 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3596</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3596</guid>
-      <description>Pericolosità: Pericolosità 1
-
-Previsore/i: Federico Negro
-
-Sebbene sul territorio nazionale non siano previsti temporali, ma possibili rovesci convettivi nel pomeriggio-sera all'entrata della bora in Puglia e in alto Adriatico, a seguito…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3596"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgwOSwicHVyIjoiYmxvYl9pZCJ9fQ==--5973f0f0e22c7f6a7fbd2b62fd6aa8e0b7768080/27_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Thu, 26 Nov 2026 22:48:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
