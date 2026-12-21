@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:01:52 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 22 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3618</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3618</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Gabriele Bentivoglio
+
+Permane la presenza di una saccatura sul Mediterraneo occidentale e dopo il transito di un minimo di pressione sull'Italia nel corso del lunedì, un nuovo…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3618"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzMSwicHVyIjoiYmxvYl9pZCJ9fQ==--2d3f387fdf54ef13acee6c3e267c73edbc9c738d/mappa.png" type="image/png" length="0"/>
+      <pubDate>Mon, 21 Dec 2026 11:47:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 21 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3617</link>
@@ -234,18 +246,6 @@ Previsore/i: Giorgio Rotunno
 Su buona parte del dominio previsionale proseguirà l'avvezione di aria fredda continentale dai quadranti nord-orientali. Il profilo atmosferico, dalle regioni settentrionali a quelle centrali, risulterà…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3598"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMSwicHVyIjoiYmxvYl9pZCJ9fQ==--f7f5b31b962b7b120b678589c811ce9d41fe5edb/29_11_2026.png" type="image/png" length="0"/>
       <pubDate>Sun, 29 Nov 2026 08:50:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 28 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3597</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3597</guid>
-      <description>Pericolosità: Pericolosità 1
-
-Previsore/i: Daniele Nigro
-
-Nella giornata di sabato, la discesa di una saccatura da nord determinerà condizioni di debole instabilità sulle regioni centro-meridionali. Tale saccatura sarà accompagnata da un’avvezione…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3597"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMCwicHVyIjoiYmxvYl9pZCJ9fQ==--d5c6a1e51145de52c998a0d6cbf0d6ae4e76e921/28_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
