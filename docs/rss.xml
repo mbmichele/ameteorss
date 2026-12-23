@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:01:45 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 24 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3619</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3619</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Pierluigi Randi
+
+Sul dominio di previsione prevale un vasto campo anticiclonico ben strutturato a tutte le quote, ma con i massimi collocati sul settore più occidentale. Ciò…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3619"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzMiwicHVyIjoiYmxvYl9pZCJ9fQ==--d543dd3eced422a2158a8851f800e466283c8f89/24_12_2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Wed, 23 Dec 2026 16:55:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 22 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3618</link>
@@ -234,18 +246,6 @@ Previsore/i: Michele Tonnini
 La rimonta dell’alta pressione azzorriana darà luogo a tempo in prevalenza stabile e assenza di convezione significativa. Da segnalare solo la presenza di nuvolosità bassa…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3599"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMiwicHVyIjoiYmxvYl9pZCJ9fQ==--30aadef7b3817492603493666f524c7d9fc3bfa0/mappa_30-11-2026.png" type="image/png" length="0"/>
       <pubDate>Sun, 29 Nov 2026 10:50:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 29 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3598</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3598</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Giorgio Rotunno
-
-Su buona parte del dominio previsionale proseguirà l'avvezione di aria fredda continentale dai quadranti nord-orientali. Il profilo atmosferico, dalle regioni settentrionali a quelle centrali, risulterà…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3598"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMSwicHVyIjoiYmxvYl9pZCJ9fQ==--f7f5b31b962b7b120b678589c811ce9d41fe5edb/29_11_2026.png" type="image/png" length="0"/>
-      <pubDate>Sun, 29 Nov 2026 08:50:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
