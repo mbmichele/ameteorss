@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:01:42 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 26 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3621</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3621</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Daniele Nigro
+
+Nella giornata di sabato, la presenza di un vortice depressionario sul Mar Ionio favorirà condizioni di debole instabilità sulle estreme regioni meridionali. Si prevedono temporali…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3621"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzNCwicHVyIjoiYmxvYl9pZCJ9fQ==--b47fc00bd78a5b6d23c98fd3abd844f3f09130df/26_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Fri, 25 Dec 2026 13:17:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 25 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3620</link>
@@ -234,18 +246,6 @@ Previsore/i: Diego Bellotti
 Sul dominio di previsione le condizioni meteorologiche saranno caratterizzate da un anticiclone a Nord e lo scorrimento di un cut-off in quota al Sud associato…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3601"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--222568725e4a318268954b92aeb2868eb059a391/02-12-2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Tue, 01 Dec 2026 16:52:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 1 dicembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3600</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3600</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Gabriele Bentivoglio
-
-La presenza di un minimo sul Basso Tirreno crea le condizioni favorevoli per temporali perlopiù isolati nell'area e a ridosso delle coste della Sicilia. Viene…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3600"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMywicHVyIjoiYmxvYl9pZCJ9fQ==--474fcce8ab324aaf2a292f3736bcfa7b3d7caf17/01_12_2026.png" type="image/png" length="0"/>
-      <pubDate>Mon, 30 Nov 2026 09:04:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
