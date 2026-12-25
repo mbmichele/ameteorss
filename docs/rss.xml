@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:02:01 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 25 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3620</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3620</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Federico Negro
+
+Per la giornata di Natale, una goccia fredda in quota con moto retrogrado da NE si muove dai Balcani verso il Mar Ionio e sud…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3620"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzMywicHVyIjoiYmxvYl9pZCJ9fQ==--097aa6a27dc829817a138272e7a1784d8cc0b4fd/25_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Thu, 24 Dec 2026 23:50:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 24 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3619</link>
@@ -234,18 +246,6 @@ Previsore/i: Gabriele Bentivoglio
 La presenza di un minimo sul Basso Tirreno crea le condizioni favorevoli per temporali perlopiù isolati nell'area e a ridosso delle coste della Sicilia. Viene…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3600"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMywicHVyIjoiYmxvYl9pZCJ9fQ==--474fcce8ab324aaf2a292f3736bcfa7b3d7caf17/01_12_2026.png" type="image/png" length="0"/>
       <pubDate>Mon, 30 Nov 2026 09:04:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 30 novembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3599</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3599</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Michele Tonnini
-
-La rimonta dell’alta pressione azzorriana darà luogo a tempo in prevalenza stabile e assenza di convezione significativa. Da segnalare solo la presenza di nuvolosità bassa…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3599"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxMiwicHVyIjoiYmxvYl9pZCJ9fQ==--30aadef7b3817492603493666f524c7d9fc3bfa0/mappa_30-11-2026.png" type="image/png" length="0"/>
-      <pubDate>Sun, 29 Nov 2026 10:50:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
