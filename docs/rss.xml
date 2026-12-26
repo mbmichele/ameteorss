@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:01:47 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 27 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3622</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3622</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Gabriele Bentivoglio
+
+L'affermarsi di un'area di alta pressione sul Mediterraneo occidentale nella prima metà della giornata favorisce condizioni di stabilità. Nonostante un indebolimento dell'alta pressione e il…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3622"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzNiwicHVyIjoiYmxvYl9pZCJ9fQ==--8bfa4cce143e12b5f2cf2140073a2618cd629eb4/mappa.png" type="image/png" length="0"/>
+      <pubDate>Sat, 26 Dec 2026 12:37:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 26 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3621</link>
@@ -234,18 +246,6 @@ Previsore/i: Pierluigi Randi
 Un vasto promontorio anticiclonico di origine sub-tropicale in quota corrisponde alla chiusura di un massimo tra Mare del Nord ed Europa centro-orientale, garantendo generale stabilità…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3602"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNSwicHVyIjoiYmxvYl9pZCJ9fQ==--e352aa1b280c1a51606c0519c2d9e32327c4927d/03_12_2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Wed, 02 Dec 2026 17:36:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 2 dicembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3601</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3601</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Diego Bellotti
-
-Sul dominio di previsione le condizioni meteorologiche saranno caratterizzate da un anticiclone a Nord e lo scorrimento di un cut-off in quota al Sud associato…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3601"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--222568725e4a318268954b92aeb2868eb059a391/02-12-2026.jpg" type="image/jpeg" length="0"/>
-      <pubDate>Tue, 01 Dec 2026 16:52:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
