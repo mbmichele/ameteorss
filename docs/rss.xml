@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 29 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3624</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3624</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Giorgio Rotunno
+
+Un campo di alta pressione in medio-alta troposfera manterrà condizioni di stabilità, con assenza di temporali sull'intero dominio.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3624"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzOCwicHVyIjoiYmxvYl9pZCJ9fQ==--71bd38322045252ff3a75f28d275b3318c0c3665/29_12_2026.png" type="image/png" length="0"/>
+      <pubDate>Mon, 28 Dec 2026 21:04:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 28 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3623</link>
@@ -234,18 +246,6 @@ Previsore/i: Pier Luigi Trudu
 Nella giornata di sabato il dominio previsionale sarà ancora caratterizzato da prevalenti condizioni anticicloniche. Non sono pertanto previsti temporali.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3604"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNywicHVyIjoiYmxvYl9pZCJ9fQ==--62055118dbcbbda8f0780fbe483c483bc00d12b2/05_12_2026.png" type="image/png" length="0"/>
       <pubDate>Fri, 04 Dec 2026 22:10:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 4 dicembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3603</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3603</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Federico Negro
-
-Sull'Italia non sono previsti temporali. Un anticiclone con associate correnti settentrionali ad alta quota garantisce la piena stabilità atmosferica sul nostro dominio.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3603"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNiwicHVyIjoiYmxvYl9pZCJ9fQ==--943aa33a3800788a2b4951f73d09f60d6b6bac62/4_12_2026.png" type="image/png" length="0"/>
-      <pubDate>Thu, 03 Dec 2026 23:40:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
