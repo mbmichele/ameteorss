@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 30 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3625</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3625</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Diego Bellotti
+
+Sul dominio di previsione transiterà un anticiclone mobile che lascerà subito spazio, già dalla serata, all'attivazione di umidi flussi sud-occidentali che provocheranno la formazione di…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3625"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzOSwicHVyIjoiYmxvYl9pZCJ9fQ==--66c25ea5941a549036d977b792fbb8b778b685d3/30-12-2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Tue, 29 Dec 2026 17:52:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 29 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3624</link>
@@ -234,18 +246,6 @@ Previsore/i: Michele Tonnini
 La presenza di una solida struttura anticiclonica sul Mediterraneo centro-occidentale determinerà, per la giornata di lunedì, condizioni di tempo stabile e in gran parte soleggiato…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3605"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxOCwicHVyIjoiYmxvYl9pZCJ9fQ==--c43f6f3de8017a9da42b3860801336239ea3b99f/mappa_07-12-2026.png" type="image/png" length="0"/>
       <pubDate>Sun, 06 Dec 2026 17:15:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 5 dicembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3604</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3604</guid>
-      <description>Pericolosità: Nessun pericolo
-
-Previsore/i: Pier Luigi Trudu
-
-Nella giornata di sabato il dominio previsionale sarà ancora caratterizzato da prevalenti condizioni anticicloniche. Non sono pertanto previsti temporali.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3604"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxNywicHVyIjoiYmxvYl9pZCJ9fQ==--62055118dbcbbda8f0780fbe483c483bc00d12b2/05_12_2026.png" type="image/png" length="0"/>
-      <pubDate>Fri, 04 Dec 2026 22:10:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
