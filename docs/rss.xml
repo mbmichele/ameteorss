@@ -5,7 +5,7 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:01:41 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
     <item>
       <title>Previsione per il 29 dicembre 2026</title>
@@ -18,6 +18,18 @@ Previsore/i: Giorgio Rotunno
 Un campo di alta pressione in medio-alta troposfera manterrà condizioni di stabilità, con assenza di temporali sull'intero dominio.&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3624"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzOCwicHVyIjoiYmxvYl9pZCJ9fQ==--71bd38322045252ff3a75f28d275b3318c0c3665/29_12_2026.png" type="image/png" length="0"/>
       <pubDate>Mon, 28 Dec 2026 21:04:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Previsione per il 28 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3623</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3623</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Michele Tonnini
+
+Nella giornata di lunedì, lo scorrimento di una debole depressione in quota sul bordo orientale dell’alta pressione azzorriana darà luogo, nel corso della giornata, a…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3623"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgzNywicHVyIjoiYmxvYl9pZCJ9fQ==--f14ed2bc493eb6b660910e0a13ecf580744267b3/mappa_28-12-2026.png" type="image/png" length="0"/>
+      <pubDate>Sun, 27 Dec 2026 15:54:00 +0100</pubDate>
     </item>
     <item>
       <title>Previsione per il 27 dicembre 2026</title>
