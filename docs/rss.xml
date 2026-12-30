@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:01:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:01:45 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 31 dicembre 2026</title>
+      <link>https://www.pretemp.it/previsioni/3627</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3627</guid>
+      <description>Pericolosità: Pericolosità 0
+
+Previsore/i: Pierluigi Randi
+
+Una profonda saccatura in quota di origine nord-atlantica tenderà ad affondare sul bacino centrale del Mediterraneo, associata all’ingresso di aria polare marittima ben più fredda…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3627"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzg0MSwicHVyIjoiYmxvYl9pZCJ9fQ==--296e168027b8a74878dfd991a19ce6d4b69c432b/31_12_2026.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Wed, 30 Dec 2026 18:02:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 30 dicembre 2026</title>
       <link>https://www.pretemp.it/previsioni/3625</link>
@@ -234,18 +246,6 @@ Previsore/i: Diego Bellotti
 Il quadro sinottico sul dominio di previsione vedrà la persistenza di flussi da NNW in media-alta troposfera; nel corso della giornata transiterà un onda corta…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3606"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
       <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxOSwicHVyIjoiYmxvYl9pZCJ9fQ==--495680ad1869f934319367721d4454aca99f18d4/09-12-2026.jpg" type="image/jpeg" length="0"/>
       <pubDate>Tue, 08 Dec 2026 16:16:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Previsione per il 7 dicembre 2026</title>
-      <link>https://www.pretemp.it/previsioni/3605</link>
-      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3605</guid>
-      <description>Pericolosità: Pericolosità 0
-
-Previsore/i: Michele Tonnini
-
-La presenza di una solida struttura anticiclonica sul Mediterraneo centro-occidentale determinerà, per la giornata di lunedì, condizioni di tempo stabile e in gran parte soleggiato…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3605"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
-      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzgxOCwicHVyIjoiYmxvYl9pZCJ9fQ==--c43f6f3de8017a9da42b3860801336239ea3b99f/mappa_07-12-2026.png" type="image/png" length="0"/>
-      <pubDate>Sun, 06 Dec 2026 17:15:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
