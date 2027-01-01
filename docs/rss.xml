@@ -5,8 +5,20 @@
     <link>https://www.pretemp.it</link>
     <description>Feed RSS non ufficiale generato tramite scraping dell'archivio pubblico di pretemp.it. PRETEMP non emette allerte, ma previsioni probabilistiche sperimentali. Per l'allertamento ufficiale fare sempre riferimento al Dipartimento di Protezione Civile.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:01:05 +0000</lastBuildDate>
     <generator>ameteorss/1.7.1 (scraper non ufficiale)</generator>
+    <item>
+      <title>Previsione per il 2 gennaio 2027</title>
+      <link>https://www.pretemp.it/previsioni/3629</link>
+      <guid isPermaLink="true">https://www.pretemp.it/previsioni/3629</guid>
+      <description>Pericolosità: Nessun pericolo
+
+Previsore/i: Pier Luigi Trudu
+
+Una saccatura derivante da un'area depressionaria con centro sul Mare del Nord inizierà ad approfondirsi gradualmente verso il Mediterraneo nella seconda parte della giornata di…&lt;br/&gt;&lt;br/&gt;&lt;a href="https://www.pretemp.it/previsioni/3629"&gt;Continua a leggere su pretemp.it →&lt;/a&gt;</description>
+      <enclosure url="https://www.pretemp.it/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzg0MywicHVyIjoiYmxvYl9pZCJ9fQ==--f1dffb787b4c09cd3c7153cc56f86b26eff06e6f/02_01_2027.png" type="image/png" length="0"/>
+      <pubDate>Fri, 01 Jan 2027 20:32:00 +0100</pubDate>
+    </item>
     <item>
       <title>Previsione per il 1 gennaio 2027</title>
       <link>https://www.pretemp.it/previsioni/3628</link>
